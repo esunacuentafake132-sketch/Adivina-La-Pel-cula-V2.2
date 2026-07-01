@@ -253,3 +253,20 @@ btnVolver.onclick = () => {
     }
 
 };
+const modalSalir = document.getElementById("modalSalir");
+const confirmarSalir = document.getElementById("confirmarSalir");
+const cancelarSalir = document.getElementById("cancelarSalir");
+
+btnVolver.onclick = () => {
+    modalSalir.style.display = "flex";
+};
+
+cancelarSalir.onclick = () => {
+    modalSalir.style.display = "none";
+};
+
+confirmarSalir.onclick = () => {
+    modalSalir.style.display = "none";
+    juego.style.display = "none";
+    menu.style.display = "block";
+};
