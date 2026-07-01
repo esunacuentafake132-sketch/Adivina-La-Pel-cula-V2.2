@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adivina la Película</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PANTALLA DE INICIO -->
+<div id="inicio" class="pantalla">
+
+    <div class="inicio-contenido">
+        <h1>🎬 Adivina la Película</h1>
+
+        <p>🍿 ¿Estás listo para demostrar cuánto sabes de cine?</p>
+
+        <button id="btnInicio" class="botonInicio">
+            ▶ INICIAR
+        </button>
+
+    </div>
+
+</div>
+
+<!-- MENÚ PRINCIPAL -->
+<div id="menu" class="pantalla" style="display:none;">
+
+    <h1>🎬 Adivina la Película</h1>
+    <h2>💬 Adivina la Frase</h2>
+
+    <button id="continuar">▶️ Continuar partida</button>
+
+    <button id="nuevaPartida">🆕 Nueva partida</button>
+
+    <button id="logros">🏆 Logros</button>
+
+    <button id="tienda">🛒 Tienda</button>
+
+    <button id="ajustes">⚙️ Ajustes</button>
+
+    <button id="creditos">ℹ️ Créditos</button>
+
+</div>
+
+<!-- PANTALLA DEL JUEGO -->
+<div id="juego" class="pantalla" style="display:none;">
+  <button id="volverMenu" class="volver">⬅️</button>
+
+    <h2>🪙 Monedas: <span id="monedas">0</span></h2>
+
+    <h3>
+        📖 <span id="numeroPregunta">1</span>/<span id="totalPreguntas">100</span>
+        &nbsp;&nbsp;
+        ✅ <span id="aciertos">0</span>
+        &nbsp;&nbsp;
+        ❌ <span id="fallos">0</span>
+    </h3>
+
+    <h1 id="frase"></h1>
+
+    <div id="opciones"></div>
+
+    <button id="pista">💡 Pista (25 🪙)</button>
+
+    <button id="siguiente" style="display:none;">
+        ➡️ Siguiente
+    </button>
+
+    <p id="mensaje"></p>
+
+</div>
+
+<!-- VENTANA PERSONALIZADA -->
+<div id="confirmacion" class="popup" style="display:none;">
+
+    <div class="popup-contenido">
+
+        <h2>🎬 Nueva partida</h2>
+
+        <p>
+            ¿Seguro que quieres empezar una nueva partida?<br><br>
+            Se borrará todo tu progreso guardado.
+        </p>
+
+        <button id="btnSi">🟢 Sí, empezar</button>
+
+        <button id="btnNo">🔴 Cancelar</button>
+
+    </div>
+
+</div>
+
+<script>
+document.getElementById("btnInicio").addEventListener("click", function(){
+
+    document.getElementById("inicio").style.display="none";
+    document.getElementById("menu").style.display="block";
+
+});
+</script>
+
+<script src="preguntas.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
